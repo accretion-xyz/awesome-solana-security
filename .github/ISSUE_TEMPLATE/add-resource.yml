@@ -1,0 +1,74 @@
+name: Suggest a resource
+description: Propose a new Solana security resource or a correction to an existing entry.
+title: "[Resource]: "
+labels:
+  - resource
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the list. Please read `CONTRIBUTING.md` and do not disclose live vulnerabilities here.
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: Canonical title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+      placeholder: https://example.com/resource
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Suggested section
+      options:
+        - Start here
+        - Secure program development
+        - AI-assisted review
+        - Static analysis and formal verification
+        - Testing, fuzzing, and simulation
+        - Reverse engineering
+        - Rust and dependency hygiene
+        - CTFs, workshops, and vulnerable programs
+        - Research papers and ecosystem studies
+        - Security blogs and research teams
+        - Hacks, postmortems, and disclosures
+        - Public audit reports
+        - Operational security and incident response
+        - Bug bounties and audit competitions
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Why it belongs
+      description: Explain the resource's Solana-security relevance and practical value.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Proposed one-sentence description
+      placeholder: What it covers and why it is useful.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched the README for duplicates.
+          required: true
+        - label: I tested the link without relying on an authenticated session.
+          required: true
+        - label: I disclosed whether the resource is commercial, hosted, archived, or experimental.
+          required: true
+        - label: This issue contains no confidential information or undisclosed live vulnerability.
+          required: true
+
