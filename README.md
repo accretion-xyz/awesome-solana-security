@@ -27,6 +27,7 @@ The list favors primary sources, reproducible research, public reports, and tool
 - [Public audit reports](#public-audit-reports)
 - [Operational security and incident response](#operational-security-and-incident-response)
 - [Bug bounties and audit competitions](#bug-bounties-and-audit-competitions)
+- [Related and historical lists](#related-and-historical-lists)
 - [Contributing](#contributing)
 
 ## Start here
@@ -92,11 +93,19 @@ Tools accelerate a review; they do not establish that a program is safe. Pin ver
 
 ### AI-assisted review
 
+#### Services
+
 - **[HackHack.ai](https://www.hackhack.ai/)** — Solana-specific AI auditor for Anchor, native Rust, and Pinocchio programs. It emphasizes findings paired with synthesized proof-of-concept tests. Hosted and commercial.
 - [Trident Arena](https://tridentarena.xyz/) — Ackee's AI-assisted security review service for Solana programs, designed to complement manual audit work. Hosted and commercial.
 - [AnchorScan](https://anchorscan.ca/) — AI-assisted Anchor analysis available through a hosted interface and local CLI.
 
-Review terms and data-handling policies before uploading private code. Treat generated findings and proofs as untrusted input, and never substitute AI output for threat modeling, manual review, or independent testing.
+#### Agent skills
+
+- [Solana Auditor Skills](https://github.com/sanbir/solana-auditor-skills) — Open-source skill that orchestrates eight specialized review agents over Solana/Rust programs, with an optional deeper protocol-analysis pass.
+- [auditor-skill](https://github.com/solanabr/auditor-skill) — Open-source agent skill covering Solana programs, full-stack and operational surfaces, with scoped checklists, PoC and fix-patch workflows, and optional local analysis tools.
+- [Solana Audit Skill](https://github.com/Berektassuly/solana-audit-skill) — Evidence-oriented skill built around public-report taxonomy, release gates, transaction safety, Token-2022 policy, remediation verification, and structured reporting.
+
+Review terms and data-handling policies before uploading private code. Before installing an agent skill, inspect its instructions and scripts, pin a reviewed commit, and understand the filesystem, shell, network, and sub-agent access it requests. Treat generated findings and proofs as untrusted input, and never substitute AI output for threat modeling, manual review, or independent testing.
 
 ### Static analysis and formal verification
 
@@ -289,6 +298,7 @@ Read the exact scope, commit hash, assumptions, severity model, date, and remedi
 
 ## Operational security and incident response
 
+- [SOS Standard — Solana Organization Security](https://publish.obsidian.md/sos/standard/README) — Accretion's open, work-in-progress framework for Solana protocol teams, with four maturity levels, Solana-specific operational controls, implementation guides, auditor checklists, and document templates.
 - [Solana Security Initiatives](https://solana.com/news/solana-ecosystem-security) — Ecosystem programs for prevention, detection, and response.
 - [STRIDE](https://blog.asymmetric.re/introducing-stride-a-security-program-for-the-solana-ecosystem/) — Proactive ecosystem-wide review by Asymmetric Research.
 - [SEAL 911](https://securityalliance.org/seal-911) — Emergency channel connecting projects with vetted incident responders.
@@ -303,13 +313,18 @@ Before launch, define owners for upgrade authority, treasury, oracle response, R
 ## Bug bounties and audit competitions
 
 - [Immunefi Bug Bounties](https://immunefi.com/bug-bounty/) — Search for Solana projects and read each program's scope and proof-of-concept rules.
+- [HackenProof Programs](https://hackenproof.com/programs) — Web3 bug bounty and vulnerability-coordination platform with Solana-tagged programs and managed triage.
 - [Cantina Competitions](https://cantina.xyz/competitions) — Time-boxed reviews and invite-only security work.
 - [Code4rena](https://code4rena.com/) — Public competitive audits.
 - [Sherlock](https://audits.sherlock.xyz/contests) — Audit contests with public results.
-- [Hats Finance](https://hats.finance/) — On-chain bug bounties and security competitions.
 - [Agave Security Policy](https://github.com/anza-xyz/agave/security) — Official reporting guidance for the Solana validator client.
 
 Never assume a deployed program is in scope. Confirm the exact program ID, cluster, asset, severity criteria, testing restrictions, safe-harbor terms, and disclosure process before testing.
+
+## Related and historical lists
+
+- [Solsec](https://github.com/sannykim/solsec) — Influential early collection of Solana auditing resources, exploits, public reports, and CTFs. Treat it as a historical snapshot and expect some stale links.
+- [0xMacro's Awesome Solana Security](https://github.com/0xMacro/awesome-solana-security) — Broad companion list spanning learning material, vulnerable programs, codebases, audit reports, tools, and security research.
 
 ## Contributing
 

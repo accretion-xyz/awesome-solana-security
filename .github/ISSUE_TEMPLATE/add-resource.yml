@@ -41,6 +41,7 @@ body:
         - Public audit reports
         - Operational security and incident response
         - Bug bounties and audit competitions
+        - Related and historical lists
         - Other
     validations:
       required: true
@@ -71,4 +72,3 @@ body:
           required: true
         - label: This issue contains no confidential information or undisclosed live vulnerability.
           required: true
-
