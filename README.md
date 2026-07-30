@@ -315,7 +315,6 @@ Before launch, define owners for upgrade authority, treasury, oracle response, R
 - [Immunefi Bug Bounties](https://immunefi.com/bug-bounty/) — Search for Solana projects and read each program's scope and proof-of-concept rules.
 - [HackenProof Programs](https://hackenproof.com/programs) — Web3 bug bounty and vulnerability-coordination platform with Solana-tagged programs and managed triage.
 - [Cantina Competitions](https://cantina.xyz/competitions) — Time-boxed reviews and invite-only security work.
-- [Code4rena](https://code4rena.com/) — Public competitive audits.
 - [Sherlock](https://audits.sherlock.xyz/contests) — Audit contests with public results.
 - [Agave Security Policy](https://github.com/anza-xyz/agave/security) — Official reporting guidance for the Solana validator client.
 
