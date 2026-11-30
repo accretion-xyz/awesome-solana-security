@@ -125,6 +125,7 @@ Review terms and data-handling policies before uploading private code. Before in
 - [solana-bankrun](https://github.com/kevinheavey/solana-bankrun) — Fast TypeScript test environment built around `solana-program-test`.
 - [Surfpool](https://github.com/txtx/surfpool) — Local Solana development network with mainnet state-loading and debugging workflows.
 - [solana-program-test](https://docs.rs/solana-program-test/) — The canonical in-process Rust test framework for programs and cross-program interactions.
+- [realism-gate](https://github.com/KhomDev/realism-gate) — Open-source static checker for exploit PoC tests (Solana Rust, Anchor TypeScript, Foundry, Move) that flags privileged setup, directly written account or storage state, and assertions that cannot fail; it never runs the test.
 
 ### Reverse engineering
 
