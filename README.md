@@ -153,6 +153,7 @@ Review terms and data-handling policies before uploading private code. Before in
 - [sol-ctf-framework](https://github.com/otter-sec/sol-ctf-framework) — OtterSec's framework for authoring and running Solana CTF challenges.
 - [Cashio Exploit Workshop](https://github.com/PwnedNoMore/cashio-exploit-workshop) — A hands-on reconstruction of the Cashio exploit.
 - [Halborn Rust/Solana CTF](https://github.com/HalbornSecurity/CTFs/tree/master/HalbornCTF_Rust_Solana) — Solana-focused challenges covering implementation and protocol mistakes.
+- [Rugproof](https://github.com/KhomDev/rugproof) — Open course in five guides, from Rust basics through accounts and PDAs, Anchor internals and auditing to real exploits such as Wormhole and Cashio, with test-checked exercises for each guide.
 
 CTFs are safe environments for exploit development. Do not replay their techniques against live targets without explicit authorization.
 
