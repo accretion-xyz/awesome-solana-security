@@ -126,6 +126,8 @@ Review terms and data-handling policies before uploading private code. Before in
 - [Surfpool](https://github.com/txtx/surfpool) — Local Solana development network with mainnet state-loading and debugging workflows.
 - [solana-program-test](https://docs.rs/solana-program-test/) — The canonical in-process Rust test framework for programs and cross-program interactions.
 
+- [Preparing a Solana AMM for an Audit and a Jupiter Review](https://www.zealynx.io/research/smart-contracts/solana-amm-audit-integration-prep) — Zealynx's free guide to Jupiter quote-parity testing, rounding edge cases, fixture/build consistency, and audit-scope evidence, with a copyable integration sheet.
+
 ### Reverse engineering
 
 - [Solana Data Reverser](https://sdr.accretion.xyz/) — Accretion's browser-based decoder for unknown Solana account data; the [source is public](https://github.com/accretion-xyz/solana-data-reverser).
