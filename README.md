@@ -305,6 +305,7 @@ Read the exact scope, commit hash, assumptions, severity model, date, and remedi
 - [Solana Security.txt](https://github.com/neodyme-labs/solana-security-txt) — Put a private disclosure contact in deployed program metadata.
 - [Verified Builds](https://solana.com/docs/programs/verified-builds) — Give users and monitors a way to compare source with deployed bytecode.
 - [Sec3 Nonce and Multisig Monitoring](https://sec3.dev/free-tools/nonce-multisig-monitoring) — Monitoring for durable-nonce and Squads multisig activity.
+- [ProgramWatch](https://programwatch.dev/) — Public Solana mainnet program explorer indexing upgrade authorities, verified builds, and public IDLs, with a free JSON API.
 - [Squads Documentation](https://docs.squads.so/) — Operational reference for Solana multisig custody and policy design.
 - [Agave Security Policy](https://github.com/anza-xyz/agave/security) — Reporting path and disclosure expectations for validator/runtime vulnerabilities.
 
